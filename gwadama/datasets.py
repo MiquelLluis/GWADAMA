@@ -494,7 +494,7 @@ class Base:
 
         return strains_array, lengths
 
-    def get_times(self, *indices) -> NDArray[np.float_]:
+    def get_times(self, *indices) -> NDArray[float]:
         """Get a single time array from the complete index coordinates.
         
         If there is no time tracking (thus no stored times), a new time array
@@ -2139,7 +2139,7 @@ class BaseInjected(Base):
             
         return asd_fun, asd_array
 
-    def psd(self, frequencies: float | NDArray[np.float_]) -> NDArray[np.float_]:
+    def psd(self, frequencies: float | NDArray[float]) -> NDArray[float]:
         """Power spectral density (PSD) of the detector at given frequencies.
 
         Interpolates the PSD at the given frequencies from their array
@@ -2159,7 +2159,7 @@ class BaseInjected(Base):
             )
         return self._psd(frequencies)
 
-    def asd(self, frequencies: float | NDArray[np.float_]) -> NDArray[np.float_]:
+    def asd(self, frequencies: float | NDArray[float]) -> NDArray[float]:
         """Amplitude spectral density (ASD) of the detector at given frequencies.
 
         Interpolates the ASD at the given frequencies from their array
