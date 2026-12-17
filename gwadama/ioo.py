@@ -13,7 +13,6 @@ from tqdm.auto import tqdm
 
 from .units import *
 
-
 # Note: 'watpy' is an optional dependency and is imported lazily inside CoReManager.
 # This allows users to use CLAWDIA without requiring 'watpy' unless they need CoReManager.
 

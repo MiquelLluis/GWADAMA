@@ -1,11 +1,10 @@
-from typing import Callable
+from collections.abc import Callable
 
 import numpy as np
 from numpy.typing import NDArray
 from scipy.interpolate import make_interp_spline as sp_make_interp_spline
 
 from . import fat
-
 
 
 class NonwhiteGaussianNoise:

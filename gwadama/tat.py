@@ -3,16 +3,15 @@
 Time analysis toolkit.
 
 """
+import warnings
 from collections.abc import Sequence
 from fractions import Fraction
-import warnings
 
 import numpy as np
-from numpy.typing import NDArray
 import scipy as sp
+from numpy.typing import NDArray
 from scipy.interpolate import PchipInterpolator
 from scipy.signal import resample_poly
-
 
 
 def _build_uniform_grid(t0: float, t1: float, fs: float, dtype=np.float64) -> np.ndarray:

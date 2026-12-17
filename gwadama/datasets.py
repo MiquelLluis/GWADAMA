@@ -10,33 +10,34 @@ There are two basic type of datasets, clean and injected:
 - Injected datasets' classes inherit from the BaseInjected class, and
   optionally from other UserDefined(Base) classes.
 """
-from copy import deepcopy
 import itertools
-from typing import Callable, Any, overload
 import warnings
+from collections.abc import Callable
+from copy import deepcopy
+from typing import Any, overload
 
 # from gwpy.timeseries import TimeSeries  # Lazy import
 import numpy as np
-from numpy.typing import NDArray, ArrayLike
 import pandas as pd
 import scipy as sp
+from numpy.typing import ArrayLike, NDArray
 from scipy.interpolate import make_interp_spline as sp_make_interp_spline
 from sklearn.model_selection import train_test_split
 from tqdm.auto import tqdm
 
-from . import ioo
-from . import detectors
-from . import dictools
-from . import fat
-from . import synthetic
-from . import tat
+from . import detectors, dictools, fat, ioo, synthetic, tat
 from .units import *
 
-
-__all__ = ['Base', 'BaseInjected',
-           'SyntheticWaves', 'InjectedSyntheticWaves',
-           'UnlabeledWaves', 'InjectedUnlabeledWaves',
-           'CoReWaves', 'InjectedCoReWaves']
+__all__ = [
+    'Base',
+    'BaseInjected',
+    'CoReWaves',
+    'InjectedCoReWaves',
+    'InjectedSyntheticWaves',
+    'InjectedUnlabeledWaves',
+    'SyntheticWaves',
+    'UnlabeledWaves',
+]
 
 
 class Base:

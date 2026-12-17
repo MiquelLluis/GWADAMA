@@ -13,10 +13,9 @@ gravitational-wave data-related operations:
 - Export to several formats.
 
 """
+from . import fat, synthetic, tat
 from .datasets import *
 from .ioo import CoReManager
-from . import fat
-from . import synthetic
-from . import tat
 
 __version__ = "0.4.2.dev0"
+__all__ = ['CoReManager', 'fat', 'synthetic', 'tat']

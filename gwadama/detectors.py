@@ -1,9 +1,9 @@
-from typing import Callable
+from collections.abc import Callable
 
 import bilby
 import numpy as np
-from numpy.typing import NDArray
 import scipy as sp
+from numpy.typing import NDArray
 
 from . import tat
 

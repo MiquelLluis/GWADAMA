@@ -1,10 +1,10 @@
 """dictools.py
 
 Collection of utility functions related to nested Python dictionaries.
-
 """
 # from copy import deepcopy  # Lazy import
-from typing import Any, Iterable
+from collections.abc import Iterable
+from typing import Any
 
 import numpy as np
 
